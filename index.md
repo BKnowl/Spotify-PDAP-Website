@@ -11,3 +11,4 @@ Music is something i've always been quite interested in, especially in repsect t
 
 I was interested in looking at my own means of categorizing music and how that might differ from the genres already attributed to songs. For example, some of my playlists were made solely to document my time at Carleton, whereas another was made to group songs together that have a very specific scratchy sound on the guitar. I thought it would be interesting to see how these playlists might be interpreted given just the data associated with the songs, especially considering how much of my own categorization is dependent on personal experiences and associations with music. 
 
+[View my paradata](paradata.html)
