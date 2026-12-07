@@ -49,5 +49,29 @@ There were ultimately two sets of information I could work with: my own observat
 
 ___
 
+## Data Collection and Transformation 
+Having exported my Spotify Data, I was left with 45 individual CSV files. There were a couple of discrepancies between what I had intially recorded and what Exportify gave me. My original log contained 46 playlists, with one titled "Rollo Tamasi" being the only playlist without a corresponding export. I dont really know why. The song counts for playlists titled "Da Jawn" and "Carletonish&Happenstance" also differed by one. 
+
+### Combining the Data 
+The 45 CSV files were combined into one table. Additional columns were introduced to indentify the original playlist, filename and row from which each entry came. This was particularly important given that I wanted to explore the relationships between individual playlists. 
+
+The resulting dataset contatined: 
+|Data|Total| 
+|---|---:|
+|Playlists Documented|46|
+|Playlists Exported|45|
+|Total Track Entries|5,032|
+|Distinct Spotify track URIs|4,027|
+|Entreies without a track URI|2|
+|Entries without genre labels|1,448|
+
+I decided to keep songs that appeared more than once throughout the collection. Had I removed these repeated entries, I would have lost the ability to explore how the same song had found its way into playlists I had made for potentially different reasons. 
+
+### Issues with Genre Data 
+Perhaps the biggest issue I encountered was that 28.8% of the entries had no associated genre labels. Given that my research question was centered around genres, this was quite a substanial amount of missing information. 
+
+I could have gone through these songs and assigned genres myself to them, though I felt this would defeat part of the purpose of the project. I wanted to compare my own understanding of music with the categories already present in the data. Introducing my own genre lables would have influenced that comparison. 
+
+I therefore retained the entries with missing genres and considered the availability of genre dat when comparing individual playlists. The original exports were also left unaltered so that the transformed data could always be traced back to its source. 
 
 [View my paradata](paradata.html)
