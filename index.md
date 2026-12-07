@@ -75,4 +75,22 @@ I could have gone through these songs and assigned genres myself to them, though
 
 I therefore retained the entries with missing genres and considered the availability of genre dat when comparing individual playlists. The original exports were also left unaltered so that the transformed data could always be traced back to its source. 
 
+___
+## Findings 
+
+### The Issue with Genre Labels
+My first attempt at visualizing the genre data involved picking a handful of contrasting playlists and looking at how many of their songs had associated genre labels. I realized fairly quickly that I was only looking at a small portion of my collection and that the considerable differences in playlist size made comparing the raw numbers quite difficult. 
+
+The graph below was developed using the percentage of entries with genre labels in each of the 45 exported playlists. I also wanted to retain the actual number of labelled songs alongside these percentages, given that two labelled songs out of two would appear just as complete as 100 out of 100, despite the considerable difference in the amount of information available to me. 
+
+![Genre coverage across all playlists](genre-coverage.png)
+One of the first things that stood out to me was how considerably the availablity of genre data differed between playlists. "WalkingsGoodForMyCardiovascular," for example, had no associated genre labels, whilst "CanadianaCalledSaidTheyWantTheirTougueBack"had only two labelled songs out of 53. 
+
+This became an issue when trying to establish how genre specific some of my playlists were. If both of those two songs belonged to the same genre, it would be easy to give the impression that the entire playlist was centred around that genre, despite knowing very little about the 51 songs. 
+
+I also found that, of the 399 distinct artist-name entries associated with at least two different labelled track URIs, 398 had exactly the same genre string across those tracks. This made me wonder whether I was actually comparing the genres of individual songs or the categorization of the artists themselves.
+
+### How Similar Are the Songs Within My Playlists 
+
+
 [View my paradata](paradata.html)
