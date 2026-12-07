@@ -27,4 +27,27 @@ For this project, I recorded information about 46 of my personal Spotify playlis
 
 ___
 
+## Data Collection Strategy 
+I began by going through each of my Spotify playlists individually and documenting some basic information about them. I developed a recording sheet that allowed me to dot the name of each playlist, the number of songs in it and how long it was, why I orginally made it and what I consider to be the criteria for a song to belong. I also considered whether the purpose has changed over time, discussed if it evolved out of another playlist, and a few examples of artists found within them. 
+
+I wanted to have this information written down before looking at any of the genre data. Given the nature of my research question, I thought it was important that my understanding of my own playlists wasn't influenced by the labels I would later encounter in the exported data. How I felt about my playlists may have been different than the data they truthfully represent. 
+
+### Exporting the Spotify Data 
+I used [Exportify](https://exportify.net/) to obtain a CSV file for each of my playlists. The export gave me access to 25 different variables, some of which I hadn't considered when developing my intial recording sheet. 
+
+Some of the more relevant variables to my project were: 
+- Track Name
+- Artist Name
+- Spotify track URI
+- Genres
+- Release date
+- Date added to the playlist
+
+I decided that my unit of collection would be a song within a given playlist. If a song appeared in multiple playlists, I wanted to retain each instance. I was particularly interested in what these shared songs might tell me about the relationships between playlists I had made for seemingly different purposes. 
+
+There were ultimately two sets of information I could work with: my own observations and ideas about the playlists and the metadata through Exportify. Having both gave me a means of comparing how I understood my playlists with how the music within them had been categorized in the exported data. 
+
+___
+
+
 [View my paradata](paradata.html)
