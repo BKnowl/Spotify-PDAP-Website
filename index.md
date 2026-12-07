@@ -16,15 +16,13 @@ ___
 
 ___
 ## Research Question
-How do the categories I create through my spotify playlists differ from conventional music genres? 
+I've spent a considerable amount of time making Spotify playlists over the years, and one of the things i've noticed is that I have quite different reasons for making each of them. Some of my playlists are fairly genre specfic, whereas other have more to with a particular period in my life, something I was doing at the time, or a particular sound that I would struggle to put a name to, but felt the vibe. 
 
-___
+The playlists i've made throughout my time at Carleton are particularly interesting to me in this respect. There is a reason why I've grouped certain songs together, even if they might belong to different genres. 
 
-## Synopsis 
-Music is something i've always been quite interested in, especially in repsect to how I categorize and organize it. Over the years i've accumulated a fair few playlists using spotify. Some of which are extremely specific in terms of what constitutes a song belonging in them. Others a little more broad and act as more of a repository for music of a certain genre or period. 
+What I wanted to explore through this project was how much of my own categorization of music could be understood through the genre labels provided in the spotify data. I was also interested in what the data might struggle to explain about the relationships between songs that I had established myself. 
 
-I was interested in looking at my own means of categorizing music and how that might differ from the genres already attributed to songs. For example, some of my playlists were made solely to document my time at Carleton, whereas another was made to group songs together that have a very specific scratchy sound on the guitar. I thought it would be interesting to see how these playlists might be interpreted given just the data associated with the songs, especially considering how much of my own categorization is dependent on personal experiences and associations with music. 
-
+For this project, I recorded information about 46 of my personal Spotify playlists, 45 of which were available in the exported data. By treating these playlists as a collection of digital material, I wanted to see what some of the methods we've explored throughout the course could tell me about something I've been creating and adding on to for years. 
 ___
 
 [View my paradata](paradata.html)
