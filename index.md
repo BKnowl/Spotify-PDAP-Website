@@ -56,6 +56,7 @@ Having exported my Spotify Data, I was left with 45 individual CSV files. There 
 The 45 CSV files were combined into one table. Additional columns were introduced to indentify the original playlist, filename and row from which each entry came. This was particularly important given that I wanted to explore the relationships between individual playlists. 
 
 The resulting dataset contatined: 
+
 |Data|Total| 
 |---|---:|
 |Playlists Documented|46|
