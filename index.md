@@ -10,7 +10,7 @@ ___
 - [Research Question](#research-question)
 - [Data Collection Strategy](#data-collection-strategy)
 - [Data Collection and Transformation](#data-collection-and-transformation)
-- [Findings}(#findings)
+- [Findings](#findings)
 - [Final Thoughts](#final-thoughts)
 - [Paradata](#paradata)
 
