@@ -144,5 +144,20 @@ This wasa fairly small example, though I think it says quite a lot about the dif
 
 ___
 
+## Final Thoughts 
+
+Going into this project, I was in how the categories I had created through my Spotify playlists differed from conventional music genres. Having gone through the data, I think relationship between the two is a little more complicated than I initally anticipated. 
+
+Some of my playlists showed a considerable degree of genre similarity, even when genre wasn't something I had explicitly considered when making them. Others, particularly my Carleton playlists, were much more difficult to explain through the available genre data. A lot of what connects the song within those playlists has to do with my own experiences, something that would be incredibly difficult for someone else to establish from the exported data alone. 
+
+I also found it interesting how difficult it was to translate some of my own descriptions into measurable criteria. Epics was probably the best example of this. Even when I thought I had established a fairly clear criterion for a playlist, there were exceptions that made perfect sense to me personally. 
+
+one of my biggest takeways from this project concerns how much information can be lost when we turn something into data. I had over 5,000 track entries and a considerable amount of metadata to work with, yet there were still relationship between playlists that could only really explain through my orginal log. 
+
+This has made me think a little differently about some of the archaeological exercise we've done throughout the semester. If someone were to encouter my Spotify without knowing anything about me, how much could they realistically establish about why these songs had been grouped together? They could identify patterns and relationships, though some of the reasons behind those relationships might never be apparent. 
+
+I think there is something particularly interesting about applying archaeological methods to a collection that I created myself. During the project I was able to recognize some of the limitations of the data because I already knew something about the material I was working with. That isnt necessarily a luxury we have when dealing with archaeological material from the past 
+
+---
 
 [View my paradata](paradata.html)
