@@ -76,6 +76,7 @@ I could have gone through these songs and assigned genres myself to them, though
 I therefore retained the entries with missing genres and considered the availability of genre dat when comparing individual playlists. The original exports were also left unaltered so that the transformed data could always be traced back to its source. 
 
 ___
+
 ## Findings 
 
 ### The Issue with Genre Labels
@@ -91,6 +92,57 @@ This became an issue when trying to establish how genre specific some of my play
 I also found that, of the 399 distinct artist-name entries associated with at least two different labelled track URIs, 398 had exactly the same genre string across those tracks. This made me wonder whether I was actually comparing the genres of individual songs or the categorization of the artists themselves.
 
 ### How Similar Are the Songs Within My Playlists 
+
+![Genre similarity across all playlist](All%20playlists%20-%20genre%20similarity.png)
+
+Given how considerably my playlists differed in size, I wanted to find a way of comparing them without the larger playlists naturally accumulating more genre labels. An assisted comparison was made using repeated samples of ten labelled tracks from each eligible playlists. 
+
+Some of the results were particularly interesting in relation to what I had written in my original playlist log. 
+
+| Playlist | Genre Similarlity Score | 
+| --- | ---: |
+| Sebs | 0.449 |
+| Honda Fit Speakers | 0.308 | 
+| Monte | 0.221 |
+| Longwindedness | 0.145 |
+| Random Collection Sample | 0.024 |
+| Three Carleton Playlists | approximately 0.02 each |
+
+These scores measure the overlap between sets of genre labels. They should not be interpreted as percentages of songs belonging to the same genre. 
+
+The Carleton playlists were particularly interesting to me. I'd originally described them in relation to different periods of my life at university. The fact that their similarlity scores were close those of a random sample from my collection suggests that genre had relatives little influence on how I grouped these songs together. 
+
+Longwindeded was another intersting example. I had created this playlist around the idea of owning a bookshop, yet the songs had more genre similarlity than I might have in have initially expected.
+
+### Relationships between playlists 
+
+![Shared tracks across playlists](All%20playlists%20-%20overlap.png)
+
+I also wanted to see how my playlists to one another through the songs they shared. Across the 45 exported playlists, there were 252 paris of playlists that shared at least one track URI. 
+
+WolfCreekShenanigans and Monte shared 47 different track. On the other hand, my April playlist, which I had originally described as having evolved out of Carleton Pt4, shared no identical tracks with it. 
+
+I found this part interesting. I'd established a relationship between those playlists in my log, yet that relationship couldn't be identified through the songs they contained. It may have been more to do with how the idea for one playlist came out of the other.
+
+### Representing These Relationships 
+
+![Network Threshold Experiment](Threshold%20experiment.png)
+
+In trying to visualize these relationships, I experimented with limiting which connections appeared in the network. Applying an overlap threshold of 0.04 reduced the original 252 connections to 23 and left 19 playlists without any connections. 
+
+This reminded me quite a bit of our GIS lab earlier in the semester, that I really enjoyed. In this sense a decision made to make something easier to visualize could also considerably change what someone takes away from it. 
+
+### How Accurately Can I Describe My Own Categories? 
+
+One of the smaller experiments I conducted concerned my playlist Epics. In my original log, I described the songs as usually being over five minutes long. 
+
+Of the 15 songs in the playlist, 12 met that description. Two of the exceptions were Kate Bush songs, Wuthering Heights and Suspended in Gaffa. 
+
+I had also described the playlist in relation to storytelling and changes within the music itself. Had I tried to recreate this playlist using a five minute filter like I said, I would have exxcluded songs that I considered appropriate for other reasons. 
+
+This wasa fairly small example, though I think it says quite a lot about the difficulty of trying to represent my own categories through individual pieces of metadata. 
+
+___
 
 
 [View my paradata](paradata.html)
