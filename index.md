@@ -13,7 +13,7 @@ ___
 - [Findings](#findings)
 - [Final Thoughts](#final-thoughts)
 - [Supporting Documentation](#supporting-documentation)
-- [Paradata](#paradata)
+- [Paradata](#view-my-paradata)
 
 ___
 
