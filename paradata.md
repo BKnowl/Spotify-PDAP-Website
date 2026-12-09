@@ -2,6 +2,7 @@
 title: paradata 
 layout: defeault 
 ___
+
 ## Paradata 
 
 Much of the processes behind this project can be found within my obsidian vault. I've included references to some of the more relevant notes throughout this document, particularly where ideas from class influences how I went about working with my collection. 
