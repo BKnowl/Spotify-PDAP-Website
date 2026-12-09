@@ -12,6 +12,7 @@ ___
 - [Data Collection and Transformation](#data-collection-and-transformation)
 - [Findings](#findings)
 - [Final Thoughts](#final-thoughts)
+- [Supporting Documentation](#Supporting-Documentation)
 - [Paradata](#paradata)
 
 ___
@@ -124,7 +125,7 @@ There was also considerable difference between the playlists at the top of the g
 ### Relationships between playlists 
 The idea for this graph came largely from the historical cemetary network exercise we did earlier in the semester. I wanted to see whether similar relationships could be established between my Spotify playlists through the songs they shared. 
 
-The heatmap lists all 45 exported playlists along both axes, with each square representing the relationship between two playlists. The overlap was calculated by dividing the number of unique tracks shared between two playlists by the total number of unique tracks contained between them. A score of zero indicated that they have no identical tracks. This also explains why the diagonal running through the graph represents complete overlap, as each playlist is being compared with itself. 
+The heatmap lists all 45 exported playlists along both axes, with each square representing the relationship between two playlists. The overlap was calculated by dividing the number of unique tracks shared between two playlists by the total number of unique tracks contained between them. A score of zero indicated that they have no identical tracks. 
 
 I liked the idea of representing these relationships through a heatmap because every playlist would remain visible, including those that had very little or nothing in common with the rest of my collection. 
 
@@ -172,5 +173,13 @@ This has made me think a little differently about some of the archaeological exe
 I think there is something particularly interesting about applying archaeological methods to a collection that I created myself. Throughout the project I was able to recognize some of the limitations of the data becuase I already knew something about the material I was working with.
 
 ---
+## Supporting Documentation
 
-[View my paradata](paradata.html)
+I more so used obsidian throughout this project (as i'm fairly used to the program, utilizing it throughout my degree for notetaking and research) to work through my ideas, and document some of the issues I encountered and explore relationships between playlists, notably through graph view. 
+
+The vault contains my research notes, original playlist descriptions, experiments, visualizations and paradata.
+
+- [Download my Obsidian Vault](PDAP.zip)
+- [View my paradata](paradata.html)
+
+The zip file can be extracted and opened in an obsidian vault or read as text files through computer. 
