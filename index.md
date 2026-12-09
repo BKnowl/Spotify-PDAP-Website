@@ -1,4 +1,7 @@
 ## Personal Digital Archaeology Project
+
+An exploration of personal music categorization through Spotify Playlists
+
 Hist 3000 - Fall 2026 
 
 ___
