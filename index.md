@@ -12,7 +12,7 @@ ___
 - [Data Collection and Transformation](#data-collection-and-transformation)
 - [Findings](#findings)
 - [Final Thoughts](#final-thoughts)
-- [Supporting Documentation](#Supporting-Documentation)
+- [Supporting Documentation](#supporting-documentation)
 - [Paradata](#paradata)
 
 ___
