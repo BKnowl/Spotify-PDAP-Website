@@ -179,7 +179,12 @@ I more so used obsidian throughout this project (as i'm fairly used to the progr
 
 The vault contains my research notes, original playlist descriptions, experiments, visualizations and paradata. The vault also contains the working CSV files I used throughout the project. 
 
-- [Download my Obsidian Vault](PDAP.zip)
-- [View my paradata](paradata.html)
+ [Download my Obsidian Vault](PDAP.zip)
 
 The zip file can be extracted and opened in an obsidian vault or read as text files through computer. 
+
+---
+
+[View my paradata](paradata.html)
+
+
