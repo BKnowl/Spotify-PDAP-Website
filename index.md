@@ -177,7 +177,7 @@ I think there is something particularly interesting about applying archaeologica
 
 I more so used obsidian throughout this project (as i'm fairly used to the program, utilizing it throughout my degree for notetaking and research) to work through my ideas, and document some of the issues I encountered and explore relationships between playlists, notably through graph view. 
 
-The vault contains my research notes, original playlist descriptions, experiments, visualizations and paradata.
+The vault contains my research notes, original playlist descriptions, experiments, visualizations and paradata. The vault also contains the working CSV files I used throughout the project. 
 
 - [Download my Obsidian Vault](PDAP.zip)
 - [View my paradata](paradata.html)
