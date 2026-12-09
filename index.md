@@ -13,7 +13,7 @@ ___
 - [Findings](#findings)
 - [Final Thoughts](#final-thoughts)
 - [Supporting Documentation](#supporting-documentation)
-- [Paradata](#view-my-paradata)
+- [View My Paradata](#view-my-paradata)
 
 ___
 
@@ -184,7 +184,8 @@ The vault contains my research notes, original playlist descriptions, experiment
 The zip file can be extracted and opened in an obsidian vault or read as text files through computer. 
 
 ---
+## View my Paradata
 
-[View my paradata](paradata.html)
+[Paradata](paradata.html)
 
 
