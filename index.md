@@ -1,6 +1,3 @@
-# Welcome to my Project 
-___
-
 ## Personal Digital Archaeology Project
 Hist 3000 - Fall 2026 
 
@@ -18,7 +15,7 @@ ___
 ___
 
 ## Research Question
-#### How do the categories I create through my spotify playlists differ from conventional music genres
+### How do the categories I create through my spotify playlists differ from conventional music genres
 
 I've spent a considerable amount of time making Spotify playlists over the years, and one of the things i've noticed is that I have quite different reasons for making each of them. Some of my playlists are fairly genre specfic, whereas others have more to with a particular period in my life, something I was doing at the time, or a particular sound that I would struggle to put a name to, but felt the vibe. 
 
@@ -88,16 +85,21 @@ I ended up looking at the percentage of entries with genre labels across all 45 
 
 I also wanted to retain the actual number of labelled songs alongside these percentages. Two labelled songs out of two would appear just as complete as 100 out of 100, despite the considerable difference in the amount of information I'd have to work with. 
 
-![Genre coverage across all playlists](All%20playlists%20-%20coverage.png)
+[![Genre coverage across all playlists](All%20playlists%20-%20coverage.png)](All%20playlists%20-%20coverage.png)
+*Click Graph to Enlarge it*
+
 One of the first things that stood out to me was how considerably the availablity of genre data differed between playlists. "WalkingsGoodForMyCardiovascular," for example, had no associated genre labels, whilst "CanadianaCalledSaidTheyWantTheirTougueBack"had only two labelled songs out of 53. 
 
 The problem with this was that if both of those songs belonged to the same genre, I could give the impression that the entire playlist was centered around that genre, despite having no genre information for the other 51 songs. Even if a playlist appeared to have a high degree of genre similarity later in the project, I'd need to come back to this graph and consider how representative the available labels actually were. 
+
+Another thing I noticed when looking through the genre data was that, of the 399 distinct artist name entries associated with at least two different labelled track URIs, 398 had exactly the same genre labels across those tracks. That's nearly 100%. It made me wonder whether the genres available to me had more to do with the categorization of the artists themselves than the individual songs. 
 
 This made me reconsider what I was actually comparing. I might have two songs by the same artist in completely different playlists for completely different reasons, yet the genre data could describe both songs in the exact same way. Some of the differences in sound or feeling that I picked up on when making my playlists might never appear in the genre data. This was something I needed to keep in mind when moving forward. 
 
 ### How Similar Are the Songs Within My Playlists 
 
-![Genre similarity across all playlist](All%20playlists%20-%20genre%20similarity.png)
+[![Genre similarity across all playlist](All%20playlists%20-%20genre%20similarity.png)](All%20playlists%20-%20genre%20similarity.png)
+*Click Graph to Enlarge it*
 
 Given how considerably my playlists differed in size, I wanted to find a way of comparing them without the larger playlists naturally accumulating more genre labels. An assisted comparison was made using repeated samples of ten labelled tracks from each eligible playlists, with the test being repeated 400 times. 
 
@@ -129,7 +131,8 @@ The heatmap lists all 45 exported playlists along both axes, with each square re
 
 I liked the idea of representing these relationships through a heatmap because every playlist would remain visible, including those that had very little or nothing in common with the rest of my collection. 
 
-![Shared tracks across playlists](All%20playlists%20-%20overlap.png)
+[![Shared tracks across playlists](All%20playlists%20-%20overlap.png)](All%20playlists%20-%20overlap.png)
+*Click Graph to Enlarge it*
 
 Across the 45 exported playlists, I found 252 paris of playlists that shared at least one track URI. There were 990 possible pairings, meaning that roughly a quarter of them contained at least one identical track. Although I'd created these playlists as invidual collections of music, there was evidently a fair amount of crossover between some of them. 
 
@@ -142,7 +145,8 @@ Having looked at the relationships, I became interested in how I might go about 
 
 The graph below explores what happens when different minimum overlap values are introduced. As the value increases, weaker connections are removed and some playlists become completely isolated. I wanted to visualize this process because I was interested in how much of the original information I might end up sacrificing in an attempt to produce something easier to interpret. 
 
-![Network Threshold Experiment](Threshold%20experiment.png)
+[![Network Threshold Experiment](Threshold%20experiment.png)](Threshold%20experiment.png)
+*Click Graph to Enlarge it*
 
 Adding an overlap threshold of 0.04 meant that two playlists had to share at least 4% of their combined unqiue tracks for a connection to appear. This reduced the original 252 connections to just 23 and left 19 of my 45 playlists without visible connections. Roughly 91& of the original connections had disappeared from the representation through the introduction of this single value. 
 
