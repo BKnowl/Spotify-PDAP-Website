@@ -1,7 +1,7 @@
 ---
-title: paradata 
-layout: defeault 
-___
+title: Paradata
+layout: default
+---
 
 ## Paradata 
 
